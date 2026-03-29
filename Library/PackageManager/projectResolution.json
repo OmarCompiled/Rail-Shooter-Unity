@@ -1,28 +1,38 @@
 {
   "context": {
-    "projectPath": "/home/omar/Repos/Rail Shooter/Packages",
+    "projectPath": "/home/omar/Repos/Rail-Shooter/Packages",
     "unityVersion": "6000.3.2f1"
   },
   "inputs": [
-    "/home/omar/Repos/Rail Shooter/Packages/manifest.json",
-    "/home/omar/Repos/Rail Shooter/Packages/packages-lock.json",
+    "/home/omar/Repos/Rail-Shooter/Packages/manifest.json",
+    "/home/omar/Repos/Rail-Shooter/Packages/packages-lock.json",
     "/home/omar/Unity/Hub/Editor/6000.3.2f1/Editor/Data/Resources/PackageManager/BuiltInPackages/BuiltInPackagesCombined.sha1"
   ],
   "outputs": {
     "com.unity.ai.navigation@2.0.9": {
       "name": "com.unity.ai.navigation",
       "displayName": "AI Navigation",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.ai.navigation@5218e4bf7edc",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.ai.navigation@5218e4bf7edc",
       "fingerprint": "5218e4bf7edc04fcad4ed3836c1c41aef334b996",
       "editorCompatibility": "6000.0.0a1",
       "version": "2.0.9",
       "source": "registry",
       "testable": false
     },
+    "com.unity.cinemachine@3.1.6": {
+      "name": "com.unity.cinemachine",
+      "displayName": "Cinemachine",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.cinemachine@285f38545487",
+      "fingerprint": "285f385454873b7d4509f804a9b4c840e834066a",
+      "editorCompatibility": "2022.3.0a1",
+      "version": "3.1.6",
+      "source": "registry",
+      "testable": false
+    },
     "com.unity.collab-proxy@2.10.2": {
       "name": "com.unity.collab-proxy",
       "displayName": "Unity Version Control",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.collab-proxy@3351acaba9c9",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.collab-proxy@3351acaba9c9",
       "fingerprint": "3351acaba9c9f7fc41d4b2404fc11c55d01ab0ad",
       "editorCompatibility": "2021.3.0f1",
       "version": "2.10.2",
@@ -32,7 +42,7 @@
     "com.unity.ide.rider@3.0.38": {
       "name": "com.unity.ide.rider",
       "displayName": "JetBrains Rider Editor",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.ide.rider@1f60b3138684",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.ide.rider@1f60b3138684",
       "fingerprint": "1f60b3138684c97af67aa8d911b1632ba916d29d",
       "editorCompatibility": "2021.3.0a1",
       "version": "3.0.38",
@@ -42,7 +52,7 @@
     "com.unity.ide.visualstudio@2.0.25": {
       "name": "com.unity.ide.visualstudio",
       "displayName": "Visual Studio Editor",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.ide.visualstudio@74aa435fc4bb",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.ide.visualstudio@74aa435fc4bb",
       "fingerprint": "74aa435fc4bb41890f400130ec80f271d1292fd4",
       "editorCompatibility": "2021.3.0a1",
       "version": "2.0.25",
@@ -52,7 +62,7 @@
     "com.unity.inputsystem@1.17.0": {
       "name": "com.unity.inputsystem",
       "displayName": "Input System",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.inputsystem@02433b2481ab",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.inputsystem@02433b2481ab",
       "fingerprint": "02433b2481abc5c0063956fdc211f3d8c777447f",
       "editorCompatibility": "2022.3.0a1",
       "version": "1.17.0",
@@ -62,7 +72,7 @@
     "com.unity.multiplayer.center@1.0.1": {
       "name": "com.unity.multiplayer.center",
       "displayName": "Multiplayer Center",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.multiplayer.center@53ad5a5c2bfb",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.multiplayer.center@53ad5a5c2bfb",
       "fingerprint": "53ad5a5c2bfb024bdca1188770c49ab70cef8c69",
       "editorCompatibility": "6000.0.0a1",
       "version": "1.0.1",
@@ -72,17 +82,27 @@
     "com.unity.render-pipelines.universal@17.3.0": {
       "name": "com.unity.render-pipelines.universal",
       "displayName": "Universal Render Pipeline",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.render-pipelines.universal@ec76624224b1",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.render-pipelines.universal@ec76624224b1",
       "fingerprint": "ec76624224b19cfd74b0bd29e7df71b568c0a138",
       "editorCompatibility": "6000.3.0a1",
       "version": "17.3.0",
       "source": "builtin",
       "testable": false
     },
+    "com.unity.terrain-tools@5.3.2": {
+      "name": "com.unity.terrain-tools",
+      "displayName": "Terrain Tools",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.terrain-tools@bcd5ab3144b8",
+      "fingerprint": "bcd5ab3144b868316d5a649c5717efeab9236c2a",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "5.3.2",
+      "source": "registry",
+      "testable": false
+    },
     "com.unity.test-framework@1.6.0": {
       "name": "com.unity.test-framework",
       "displayName": "Test Framework",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.test-framework@353f8d76a670",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.test-framework@353f8d76a670",
       "fingerprint": "353f8d76a67063839e86a3fcbe8f74ca3eae4093",
       "editorCompatibility": "6000.0.44f1",
       "version": "1.6.0",
@@ -92,7 +112,7 @@
     "com.unity.timeline@1.8.9": {
       "name": "com.unity.timeline",
       "displayName": "Timeline",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.timeline@6b9e48457ddb",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.timeline@6b9e48457ddb",
       "fingerprint": "6b9e48457ddb4f64813d77fd77efc79a8f3102ae",
       "editorCompatibility": "2021.3.0a1",
       "version": "1.8.9",
@@ -102,7 +122,7 @@
     "com.unity.ugui@2.0.0": {
       "name": "com.unity.ugui",
       "displayName": "Unity UI",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.ugui@cf93031ebe2d",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.ugui@cf93031ebe2d",
       "fingerprint": "cf93031ebe2d606e464316c08cff35b9eded068c",
       "editorCompatibility": "2019.2.0a1",
       "version": "2.0.0",
@@ -112,7 +132,7 @@
     "com.unity.visualscripting@1.9.9": {
       "name": "com.unity.visualscripting",
       "displayName": "Visual Scripting",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.visualscripting@191c0d7e3b69",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.visualscripting@191c0d7e3b69",
       "fingerprint": "191c0d7e3b69bc0df1b6fed3a997c4c3a765ef6a",
       "editorCompatibility": "2021.3.0a1",
       "version": "1.9.9",
@@ -410,7 +430,7 @@
     "com.unity.ext.nunit@2.0.5": {
       "name": "com.unity.ext.nunit",
       "displayName": "Custom NUnit",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.ext.nunit@ec2d0043d6fc",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.ext.nunit@ec2d0043d6fc",
       "fingerprint": "ec2d0043d6fc7a6d17671dfca00f9c303b1d735f",
       "editorCompatibility": "2019.4.0a1",
       "version": "2.0.5",
@@ -420,7 +440,7 @@
     "com.unity.render-pipelines.core@17.3.0": {
       "name": "com.unity.render-pipelines.core",
       "displayName": "Scriptable Render Pipeline Core",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.render-pipelines.core@8903e8d3a298",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.render-pipelines.core@8903e8d3a298",
       "fingerprint": "8903e8d3a298d61ccea7817f8d7f424295c74679",
       "editorCompatibility": "6000.3.0a1",
       "version": "17.3.0",
@@ -430,7 +450,7 @@
     "com.unity.shadergraph@17.3.0": {
       "name": "com.unity.shadergraph",
       "displayName": "Shader Graph",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.shadergraph@759cfc176571",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.shadergraph@759cfc176571",
       "fingerprint": "759cfc176571a3bc1520e790cf3f7408141c1f78",
       "editorCompatibility": "6000.3.0a1",
       "version": "17.3.0",
@@ -440,17 +460,27 @@
     "com.unity.render-pipelines.universal-config@17.0.3": {
       "name": "com.unity.render-pipelines.universal-config",
       "displayName": "Universal Render Pipeline Config",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.render-pipelines.universal-config@dbe3fd082d8f",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.render-pipelines.universal-config@dbe3fd082d8f",
       "fingerprint": "dbe3fd082d8fb31428ea5de3e6074910576c83c9",
       "editorCompatibility": "6000.0.0a1",
       "version": "17.0.3",
       "source": "builtin",
       "testable": false
     },
+    "com.unity.splines@2.8.2": {
+      "name": "com.unity.splines",
+      "displayName": "Splines",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.splines@1cb7d86fc7ff",
+      "fingerprint": "1cb7d86fc7ffee63824ca302b2b8982178eeea83",
+      "editorCompatibility": "2022.3.0a1",
+      "version": "2.8.2",
+      "source": "registry",
+      "testable": false
+    },
     "com.unity.searcher@4.9.4": {
       "name": "com.unity.searcher",
       "displayName": "Searcher",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.searcher@d45a78918735",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.searcher@d45a78918735",
       "fingerprint": "d45a78918735dd5b1de2247c6e3567c60aa24115",
       "editorCompatibility": "2019.1.0a1",
       "version": "4.9.4",
@@ -460,7 +490,7 @@
     "com.unity.burst@1.8.26": {
       "name": "com.unity.burst",
       "displayName": "Burst",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.burst@21aa83e7fd8f",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.burst@21aa83e7fd8f",
       "fingerprint": "21aa83e7fd8fcc79eafc5f662d434afb183153d6",
       "editorCompatibility": "2021.3.0a1",
       "version": "1.8.26",
@@ -470,7 +500,7 @@
     "com.unity.mathematics@1.3.3": {
       "name": "com.unity.mathematics",
       "displayName": "Mathematics",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.mathematics@19a9377c4ffa",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.mathematics@19a9377c4ffa",
       "fingerprint": "19a9377c4ffa59370edad3e6a34e4445529badde",
       "editorCompatibility": "2021.3.0a1",
       "version": "1.3.3",
@@ -480,17 +510,27 @@
     "com.unity.collections@2.6.2": {
       "name": "com.unity.collections",
       "displayName": "Collections",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.collections@aea9d3bd5e19",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.collections@aea9d3bd5e19",
       "fingerprint": "aea9d3bd5e19f2a90fc3a39919974a5f3613a159",
       "editorCompatibility": "2022.3.20f1",
       "version": "2.6.2",
       "source": "registry",
       "testable": false
     },
+    "com.unity.settings-manager@2.1.1": {
+      "name": "com.unity.settings-manager",
+      "displayName": "Settings Manager",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.settings-manager@0b8638c5ce86",
+      "fingerprint": "0b8638c5ce86009d785da17b17aaf629047f64ce",
+      "editorCompatibility": "2022.3.0a1",
+      "version": "2.1.1",
+      "source": "registry",
+      "testable": false
+    },
     "com.unity.nuget.mono-cecil@1.11.6": {
       "name": "com.unity.nuget.mono-cecil",
       "displayName": "Mono Cecil",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff",
       "fingerprint": "ecb9724e46fff855c46a4f37f0a3377a3cfffc06",
       "editorCompatibility": "2019.4.0a1",
       "version": "1.11.6",
@@ -500,7 +540,7 @@
     "com.unity.test-framework.performance@3.2.0": {
       "name": "com.unity.test-framework.performance",
       "displayName": "Performance testing API",
-      "resolvedPath": "/home/omar/Repos/Rail Shooter/Library/PackageCache/com.unity.test-framework.performance@0840f58e4562",
+      "resolvedPath": "/home/omar/Repos/Rail-Shooter/Library/PackageCache/com.unity.test-framework.performance@0840f58e4562",
       "fingerprint": "0840f58e45624f7677679a0f8b6a5137689e607f",
       "editorCompatibility": "2020.3.0a1",
       "version": "3.2.0",
