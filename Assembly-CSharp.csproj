@@ -52,9 +52,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets/TerrainSampleAssets/ThirdPartyNotices.txt" />
-    <None Include="Assets/kenney_space-kit/License.txt" />
     <None Include="Assets/TerrainSampleAssets/ShaderGraphs/CustomFunctions/CustomLighting.hlsl" />
-    <None Include="Assets/kenney_particle-pack/License.txt" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
