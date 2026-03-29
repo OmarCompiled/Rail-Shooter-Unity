@@ -42,7 +42,8 @@ public class ShipController : MonoBehaviour
             rigidbody.constraints = RigidbodyConstraints.None;
             rigidbody.AddForce(500.0f * deltaTime * Vector3.up, ForceMode.Force);    
             Debug.Log("Thrust");
-        } else if(rigidbody.linearVelocity.y <= 0.1f)
+        }
+        else if(rigidbody.linearVelocity.y <= 0.3f)
         {
             Vector3 velocity = rigidbody.linearVelocity;
             rigidbody.linearVelocity = new Vector3(velocity.x, 0.0f, velocity.z);
